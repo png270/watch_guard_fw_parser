@@ -1,0 +1,5 @@
+xmltodict
+pandas
+matplotlib
+plotly
+streamlit
